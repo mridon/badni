@@ -1,0 +1,21 @@
+Metadata-Version: 2.4
+Name: brain_age
+Version: 0.1.0
+Requires-Python: >3.10
+Requires-Dist: torch
+Requires-Dist: torchvision
+Requires-Dist: lightning>=2.5
+Requires-Dist: omegaconf
+Requires-Dist: pandas
+Requires-Dist: matplotlib
+Requires-Dist: seaborn
+Requires-Dist: scikit-learn
+Requires-Dist: tabulate
+Requires-Dist: torchmetrics
+Requires-Dist: nibabel
+Requires-Dist: ipykernel
+Provides-Extra: dev
+Requires-Dist: jupyter; extra == "dev"
+Requires-Dist: ipython; extra == "dev"
+Requires-Dist: black; extra == "dev"
+Requires-Dist: flake8; extra == "dev"
